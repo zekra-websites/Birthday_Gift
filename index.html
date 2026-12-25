@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هدية عيد ميلاد</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="balloons" id="balloons"></div>
+
+<section id="welcome" class="screen">
+  <div class="welcome-card">
+    <div class="gift" onclick="openGift()" role="button"
+      tabindex="0" onkeydown="if(event.key==='Enter') openGift()">
+      <div class="gift-bow"></div>
+      <div class="gift-lid"></div>
+      <div class="gift-box"></div>
+    </div>
+
+    <h1>عندك هدية جديدة!</h1>
+    <p>في مفاجأة مخصوص ليك النهارده</p>
+
+    <button onclick="openGift()">افتح الهدية 🎁</button>
+  </div>
+</section>
+
+<section id="birthday" class="hidden">
+
+  <div class="hero">
+    <div class="cake">🎂</div>
+
+    <h1>Happy Birthday</h1>
+    <h2 id="personName"></h2>
+
+    <p>النهارده يوم مميز جدًا</p>
+
+    <button onclick="showSection('message')">
+      افتح الرسالة 💌
+    </button>
+  </div>
+
+  <div id="message" class="panel hidden">
+    <h2>رسالة ليك</h2>
+
+    <p id="birthdayMessage"></p>
+
+    <button onclick="showSection('gallery')">
+      شوف الصور 📸
+    </button>
+  </div>
+
+  <div id="gallery" class="panel hidden">
+    <h2>ألبوم الصور</h2>
+
+    <div class="photos">
+      <img src="images/photo1.jpg" alt="صورة 1">
+      <img src="images/photo2.jpg" alt="صورة 2">
+      <img src="images/photo3.jpg" alt="صورة 3">
+    </div>
+
+    <button onclick="showSection('surprise')">
+      المفاجأة الأخيرة ✨
+    </button>
+  </div>
+
+  <div id="surprise" class="panel hidden">
+    <div class="big-heart">🎉</div>
+    <h2>كل سنة وإنت طيب</h2>
+    <p>يا رب السنة الجديدة تكون مليانة فرحة ونجاح وتحقيق لكل اللي بتتمناه.</p>
+
+    <button onclick="celebrate()">احتفال تاني 🎊</button>
+  </div>
+
+</section>
+
+<button id="musicBtn" onclick="toggleMusic()">♫</button>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<footer>Made by Zekra ❤️</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
